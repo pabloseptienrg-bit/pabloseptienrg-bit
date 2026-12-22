@@ -5,14 +5,23 @@
   Uno las <b>finanzas</b> y el <b>código</b>: automatizo análisis y genero contenido con inteligencia artificial.
 </p>
 
+<p align="center">
+  🎓 Universidad Iberoamericana · 📍 CDMX, México
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pablo-septien-8802a02b0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
 ---
 
 ### 🧠 Sobre mí
 
-- 🎓 Estudio **finanzas** y me interesan la valuación de empresas, el EVA, el ROIC y la estructura de capital.
+- 🎓 Estudio **finanzas** en la **IBERO CDMX** y me interesan la valuación de empresas, el EVA, el ROIC y la estructura de capital.
 - 🤖 Construyo proyectos de **IA y automatización**: modelos de lenguaje, síntesis de voz (TTS) y extracción de datos.
 - 🌱 Ahora mismo aprendo a llevar el análisis financiero a herramientas automáticas.
 - 💬 Pregúntame de **finanzas corporativas, IA generativa o automatización**.
+- 📫 Escríbeme por [LinkedIn](https://www.linkedin.com/in/pablo-septien-8802a02b0/).
 
 ---
 
